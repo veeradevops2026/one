@@ -31,7 +31,9 @@
     <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="#home">Home</a><a href="#categories">Discover</a><a href="#products">Shop all</a><a href="#story">The journal</a></nav>
   </header>
 
-  <main id="home">
+  <div class="welcome-offer" role="note"><span class="offer-tag">WELCOME OFFER</span><span>Get <strong>50% OFF</strong> on your first order</span><a href="#products">Shop now <i class="fa-solid fa-arrow-right"></i></a></div>
+
+<main id="home">
     <section class="hero">
       <div class="container hero-shell">
         <div class="hero-copy">
