@@ -323,3 +323,69 @@ body{background:#f3f2ed!important;color:#171b2b!important}
 @media(prefers-reduced-motion:no-preference){
  .category-card,.product-card,.button{transition:transform .22s ease,box-shadow .22s ease,background .22s ease}
 }
+
+
+/* Homepage promotion spotlight — prominent rich-text offer banner. */
+.welcome-offer{
+  min-height:78px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  flex-wrap:wrap!important;
+  gap:clamp(12px,2.4vw,30px)!important;
+  padding:16px 24px!important;
+  background:linear-gradient(105deg,#172033 0%,#263653 58%,#344a38 100%)!important;
+  color:#fff!important;
+  border:0!important;
+  border-block:3px solid #c8f169!important;
+  text-align:center!important;
+  box-shadow:0 10px 26px #17203320!important;
+}
+.welcome-offer .offer-tag{
+  display:inline-flex!important;
+  align-items:center!important;
+  border:1px solid #c8f169!important;
+  border-radius:999px!important;
+  padding:6px 12px!important;
+  color:#d8f6a2!important;
+  font-size:10px!important;
+  font-weight:800!important;
+  letter-spacing:.17em!important;
+}
+.welcome-offer>span:nth-child(2){
+  color:#fff!important;
+  font-size:clamp(17px,2.2vw,25px)!important;
+  font-weight:600!important;
+  letter-spacing:-.025em!important;
+}
+.welcome-offer>span:nth-child(2) strong{
+  display:inline-block!important;
+  margin:0 5px!important;
+  color:#c8f169!important;
+  font-family:Manrope,sans-serif!important;
+  font-size:clamp(30px,4.2vw,48px)!important;
+  font-weight:800!important;
+  line-height:1!important;
+  letter-spacing:-.06em!important;
+  text-shadow:0 2px 18px #c8f16935!important;
+}
+.welcome-offer a{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:9px!important;
+  padding:10px 15px!important;
+  border-radius:6px!important;
+  background:#c8f169!important;
+  color:#172033!important;
+  font-size:11px!important;
+  font-weight:800!important;
+  transition:transform .2s ease,background .2s ease!important;
+}
+.welcome-offer a:hover{transform:translateY(-2px)!important;background:#d8f69b!important}
+@media(max-width:600px){
+  .welcome-offer{gap:9px!important;padding:14px 12px!important}
+  .welcome-offer .offer-tag{font-size:8px!important}
+  .welcome-offer>span:nth-child(2){font-size:15px!important}
+  .welcome-offer>span:nth-child(2) strong{font-size:34px!important}
+  .welcome-offer a{padding:8px 11px!important;font-size:9px!important}
+}
